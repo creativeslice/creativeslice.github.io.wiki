@@ -1,0 +1,1 @@
+Footer. By [Creative Slice](https://creativeslice.com)
